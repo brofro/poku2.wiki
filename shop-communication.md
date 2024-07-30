@@ -1,19 +1,6 @@
 <details>
 
-<summary>Tips for collapsed sections</summary>
-
-### You can add a header
-
-You can add text within a collapsed section. 
-
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
-```
-
-</details>
-
+<summary>cost 1, 2, 3</summary>
 
 ```
 {
@@ -28,3 +15,32 @@ You can add an image or a code block, too.
   "shape":[[[0,0],[1,0],[2,0],[2,1]],[[0,0],[0,1],[0,2],[1,0]],[[0,1],[0,2],[1,2],[2,2]],[[1,2],[2,0],[2,1],[2,2]]]
 }
 ```
+
+```
+{
+  "effect": "deathrattle",
+  "icon": "/poku2/static/media/deathrattle.ccee72e8af57dc7562e9703d4370aace.svg",
+  "shapeId": "COR",
+  "active": true,
+  "cost": 1,
+  "text": "Deathrattle: Summon a 1/1 Magikarp",
+  "effectFunctionId": "deathrattle0",
+  "id": "Darlleen Gabe Kalina the Cure of Cartwright embarrasss Rania Andre Arnoldo and 5 great jaguars",
+  "shape":[[[0,0],[0,1],[1,0]],[[0,1],[0,2],[1,2]],[[1,2],[2,1],[2,2]],[[1,0],[2,0],[2,1]]]
+}
+```
+{
+  "effect": "divineShield",
+  "icon": "/poku2/static/media/divineshield.a024bae862fc1a08427e87bf6670051f.svg",
+  "shapeId": "T2",
+  "active": true,
+  "cost": 2,
+  "text": "Negates first instance of attack damage",
+  "id": "Renie Bealle Alf the Pair of Bountiful recognises Kendra Derk Odyssey and 25 low geese",
+  "shape":[[[0,1],[1,0],[1,1],[1,2]],[[0,1],[1,1],[1,2],[2,1]],[[1,0],[1,1],[1,2],[2,1]],[[0,1],[1,0],[1,1],[2,1]]]
+}
+```
+
+
+
+</details>
