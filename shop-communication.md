@@ -1,6 +1,6 @@
 <details>
 
-<summary>cost 1, 2, 3</summary>
+<summary>storage item</summary>
 
 ```
 {
