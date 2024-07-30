@@ -29,6 +29,8 @@
   "shape":[[[0,0],[0,1],[1,0]],[[0,1],[0,2],[1,2]],[[1,2],[2,1],[2,2]],[[1,0],[2,0],[2,1]]]
 }
 ```
+
+```
 {
   "effect": "divineShield",
   "icon": "/poku2/static/media/divineshield.a024bae862fc1a08427e87bf6670051f.svg",
